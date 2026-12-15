@@ -1,0 +1,28 @@
+Frame Timing Analyzer - TEAR.gdr2 parser test
+
+GDR2 metadata:
+Author: Wspacess
+Bot: EclipseBot 1
+Level: Tears of sin
+Recording tick rate: 240 TPS
+Replay duration: 19.125 seconds
+Input records: 63
+Player 1 input records: 63
+Press (down) events: 24
+
+Press frame indices (recording timeline):
+391, 918, 982, 1073, 1118, 1123, 1280, 1401, 1729, 1932, 1981, 2091,
+2203, 2394, 2643, 2689, 2929, 3051, 3240, 3886, 3960, 4049, 4091, 4566
+
+Frame-boundary phase check (within 0.10 target frame):
+240 FPS: 24 / 24 press events near a frame boundary
+360 FPS: 10 / 24 press events near a frame boundary
+480 FPS: 24 / 24 press events near a frame boundary
+
+For the final press (recording frame 4566):
+240 FPS: advance 0.000 / delay 1.000 target frames
+360 FPS: advance 0.000 / delay 1.000 target frames
+480 FPS: advance 0.000 / delay 1.000 target frames
+
+Interpretation: these are mathematical offsets to target frame boundaries only.
+They do not prove the number of safe frames inside a level's collision window.
